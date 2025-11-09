@@ -1,0 +1,10 @@
+{
+    "configurations": [
+    {
+        "name": "C#: SimpleCSharpConsoleApp Debug",
+        "type": "dotnet",
+        "request": "launch",
+        "projectPath": "${workspaceFolder}/SimpleCSharpConsoleApp.csproj"
+    }
+    ]
+}

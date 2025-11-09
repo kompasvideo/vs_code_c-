@@ -1,0 +1,15 @@
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\bin\Debug\net5.0\SimpleCSharpConsoleApp.exe
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\bin\Debug\net5.0\SimpleCSharpConsoleApp.deps.json
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\bin\Debug\net5.0\SimpleCSharpConsoleApp.runtimeconfig.json
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\bin\Debug\net5.0\SimpleCSharpConsoleApp.runtimeconfig.dev.json
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\bin\Debug\net5.0\SimpleCSharpConsoleApp.dll
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\bin\Debug\net5.0\SimpleCSharpConsoleApp.pdb
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\SimpleCSharpConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\SimpleCSharpConsoleApp.AssemblyInfoInputs.cache
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\SimpleCSharpConsoleApp.AssemblyInfo.cs
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\SimpleCSharpConsoleApp.csproj.CoreCompileInputs.cache
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\SimpleCSharpConsoleApp.dll
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\refint\SimpleCSharpConsoleApp.dll
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\SimpleCSharpConsoleApp.pdb
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\SimpleCSharpConsoleApp.genruntimeconfig.cache
+C:\My\CsharpProjects\VSCode\01_console\SimpleCSharpConsoleApp\obj\Debug\net5.0\ref\SimpleCSharpConsoleApp.dll
